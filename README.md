@@ -1,28 +1,34 @@
+# Hi, I'm Pedro Oliveira
 
+**Application Support Analyst | SQL & Oracle Database | Python Automation | Power BI | AWS re/Start Graduate**
 
-### Oi, eu sou o Pedro 🤙
+Based in Recife, Brazil, I have over four years of experience in IT support and enterprise technology. I work with ERP application support, incident investigation, relational databases, process automation, and business reporting. I am currently pursuing a degree in Data Science and have completed the AWS re/Start program.
 
-- Atualmente estou no 2° Período de Data Science📊
-- Estudando Python e SQL 🐍
+## What I work with
 
+- **Application support:** Tier 2 (L2) support, troubleshooting, ERP TOTVS WinThor and incident follow-up.
+- **Data:** Oracle Database, SQL, PL/SQL, data extraction and Power BI.
+- **Automation:** Python, JSON, file processing, email automation and execution logging.
+- **Infrastructure:** Windows Server, Active Directory, Linux and foundational AWS cloud knowledge.
+- **Tools:** Git, GitHub, DBeaver and VS Code.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-oliveira-29947612a/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pedrosaintsimon/)
+## Selected projects
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=pedrosaintsimon&show_icons=true&theme=dark)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pedrosaintsimon)](https://github.com/anuraghazra/github-readme-stats)
+| Project | What it demonstrates |
+| --- | --- |
+| [Oracle Database Export Automation](https://github.com/pedrosaintsimon/Export-Data-from-BD) | Python and SQL workflow for extracting Oracle data, generating JSON, packaging ZIP archives, delivering files by email and recording execution logs. Collaborative project; the public version requires configuration. |
+| [Python Automation & Practice Scripts](https://github.com/pedrosaintsimon/Exercises-codes) | Practical Python examples, including HEIC-to-JPEG image conversion with Pillow. |
+| [Personal Portfolio Website](https://github.com/pedrosaintsimon/Site_Pedro) | Responsive HTML, CSS and JavaScript interface for presenting professional experience and skills. |
 
+## Continuous learning
 
-### Tecnologias que uso no meu dia a dia
+- [Python Fundamentals](https://github.com/pedrosaintsimon/pythonsaint) — introductory programming practice.
+- [Data Visualization with Python](https://github.com/pedrosaintsimon/visualizacao-dados-python-3385168) — LinkedIn Learning course materials, credited to the original instructor.
 
-<div style="display: inline-block">
-  <br>
-  
-  <img align="center" alt="html5" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />
-<img align="center" alt="html5" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />
-<img align="center" alt="html5" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" />
-<img align="center" alt="html5" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" />
+## Professional interests
 
+Application Support, Technical Support, ERP Systems, Data Analytics, Database Operations and Cloud Support.
 
+I am interested in international opportunities where I can combine analytical problem solving, support experience and data-driven automation.
 
-</div>
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/pedro-oliveira1a/?locale=en-US)
